@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Profile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Guid>00000000-0000-0000-0000-000000000000</Guid>
+  <Name>Bento</Name>
+  <Width>2560</Width>
+  <Height>720</Height>
+  <Drag>false</Drag>
+  <BackgroundColor>#FF000000</BackgroundColor>
+  <Active>false</Active>
+  <Topmost>false</Topmost>
+  <Font>Segoe UI</Font>
+  <FontSize>26</FontSize>
+  <Color>#FFFFFFFF</Color>
+  <WindowX>0</WindowX>
+  <WindowY>0</WindowY>
+  <Resize>false</Resize>
+  <StrictWindowMatching>false</StrictWindowMatching>
+  <IsSelected>false</IsSelected>
+  <ShowFps>false</ShowFps>
+  <OpenGL>false</OpenGL>
+  <FontScale>1</FontScale>
+</Profile>

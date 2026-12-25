@@ -1,0 +1,7 @@
+bin/
+obj/
+out/
+release/
+config.ini
+*.user
+.vs/

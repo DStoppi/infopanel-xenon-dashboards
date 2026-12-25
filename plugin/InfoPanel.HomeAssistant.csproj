@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework><AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <Platforms>x64</Platforms>
+    <SelfContained>false</SelfContained>
+    <Version>1.0.0</Version>
+    <InfoPanelDir Condition="'$(InfoPanelDir)' == ''">C:\Program Files (x86)\InfoPanel</InfoPanelDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Plugin-API der installierten InfoPanel-Version; wird von InfoPanel selbst geladen -->
+    <Reference Include="InfoPanel.Plugins">
+      <HintPath>$(InfoPanelDir)\InfoPanel.Plugins.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="PluginInfo.ini" CopyToOutputDirectory="Always" />
+    <None Update="config.example.ini" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

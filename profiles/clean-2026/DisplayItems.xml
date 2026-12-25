@@ -1,0 +1,2856 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfDisplayItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Punkt CPU</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>105</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Ellipse</Type>
+    <Width>10</Width>
+    <Height>10</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF60A5FA</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF60A5FA</GradientColor>
+    <GradientColor2>#FF60A5FA</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>CPU</Name>
+    <Hidden>false</Hidden>
+    <X>114</X>
+    <Y>96</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>CPU Package</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>124</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>52</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>CPU Package</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/intelcpu/0/temperature/14</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>85</Threshold2>
+    <Threshold2Color>#FFF87171</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> °C</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>CPU Total</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>196</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFC8CCD2</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>CPU Total</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/intelcpu/0/load/0</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> %</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="BarDisplayItem">
+    <Name>CPU Last</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>248</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <_valueType>NOW</_valueType>
+    <SensorName>CPU Total</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/intelcpu/0/load/0</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <MinValue>0</MinValue>
+    <MaxValue>100</MaxValue>
+    <AutoValue>false</AutoValue>
+    <Width>160</Width>
+    <Height>4</Height>
+    <FlipX>false</FlipX>
+    <Frame>false</Frame>
+    <FrameColor>#00000000</FrameColor>
+    <Background>true</Background>
+    <BackgroundColor>#FF1C1F24</BackgroundColor>
+    <Color>#FF60A5FA</Color>    <CornerRadius>2</CornerRadius>
+    <Gradient>false</Gradient>
+    <GradientColor>#FF3B3B3B</GradientColor>
+  </DisplayItem>
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Punkt GPU</Name>
+    <Hidden>false</Hidden>
+    <X>300</X>
+    <Y>105</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Ellipse</Type>
+    <Width>10</Width>
+    <Height>10</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF4ADE80</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF4ADE80</GradientColor>
+    <GradientColor2>#FF4ADE80</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>GPU</Name>
+    <Hidden>false</Hidden>
+    <X>318</X>
+    <Y>96</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>GPU Core</Name>
+    <Hidden>false</Hidden>
+    <X>300</X>
+    <Y>124</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>52</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>GPU Core</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/gpu-nvidia/0/temperature/0</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>85</Threshold2>
+    <Threshold2Color>#FFF87171</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> °C</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>GPU Core</Name>
+    <Hidden>false</Hidden>
+    <X>300</X>
+    <Y>196</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFC8CCD2</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>GPU Core</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/gpu-nvidia/0/load/0</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> %</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="BarDisplayItem">
+    <Name>GPU Last</Name>
+    <Hidden>false</Hidden>
+    <X>300</X>
+    <Y>248</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <_valueType>NOW</_valueType>
+    <SensorName>GPU Core</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/gpu-nvidia/0/load/0</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <MinValue>0</MinValue>
+    <MaxValue>100</MaxValue>
+    <AutoValue>false</AutoValue>
+    <Width>160</Width>
+    <Height>4</Height>
+    <FlipX>false</FlipX>
+    <Frame>false</Frame>
+    <FrameColor>#00000000</FrameColor>
+    <Background>true</Background>
+    <BackgroundColor>#FF1C1F24</BackgroundColor>
+    <Color>#FF4ADE80</Color>    <CornerRadius>2</CornerRadius>
+    <Gradient>false</Gradient>
+    <GradientColor>#FF3B3B3B</GradientColor>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>RAM</Name>
+    <Hidden>false</Hidden>
+    <X>504</X>
+    <Y>96</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Memory Used</Name>
+    <Hidden>false</Hidden>
+    <X>504</X>
+    <Y>124</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>52</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Memory Used</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/ram/data/0</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> GB</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>frei</Name>
+    <Hidden>false</Hidden>
+    <X>504</X>
+    <Y>196</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFC8CCD2</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Memory Available</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/ram/data/1</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit> GB</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="BarDisplayItem">
+    <Name>RAM Last</Name>
+    <Hidden>false</Hidden>
+    <X>504</X>
+    <Y>248</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <_valueType>NOW</_valueType>
+    <SensorName>Memory</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/ram/load/0</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <MinValue>0</MinValue>
+    <MaxValue>100</MaxValue>
+    <AutoValue>false</AutoValue>
+    <Width>160</Width>
+    <Height>4</Height>
+    <FlipX>false</FlipX>
+    <Frame>false</Frame>
+    <FrameColor>#00000000</FrameColor>
+    <Background>true</Background>
+    <BackgroundColor>#FF1C1F24</BackgroundColor>
+    <Color>#FFC084FC</Color>    <CornerRadius>2</CornerRadius>
+    <Gradient>false</Gradient>
+    <GradientColor>#FF3B3B3B</GradientColor>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>VOLUME</Name>
+    <Hidden>false</Hidden>
+    <X>740</X>
+    <Y>96</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Volume</Name>
+    <Hidden>false</Hidden>
+    <X>740</X>
+    <Y>124</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>52</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Volume</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/volume-plugin/default/volume</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> %</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Ausgabegeraet</Name>
+    <Hidden>false</Hidden>
+    <X>740</X>
+    <Y>196</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFC8CCD2</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Ausgabegeraet</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/audio/output</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="BarDisplayItem">
+    <Name>Volume</Name>
+    <Hidden>false</Hidden>
+    <X>740</X>
+    <Y>248</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <_valueType>NOW</_valueType>
+    <SensorName>Volume</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/volume-plugin/default/volume</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <MinValue>0</MinValue>
+    <MaxValue>100</MaxValue>
+    <AutoValue>false</AutoValue>
+    <Width>160</Width>
+    <Height>4</Height>
+    <FlipX>false</FlipX>
+    <Frame>false</Frame>
+    <FrameColor>#00000000</FrameColor>
+    <Background>true</Background>
+    <BackgroundColor>#FF1C1F24</BackgroundColor>
+    <Color>#FFB8BEC6</Color>    <CornerRadius>2</CornerRadius>
+    <Gradient>false</Gradient>
+    <GradientColor>#FF3B3B3B</GradientColor>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>NETZ · SESSION</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>340</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>↓</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>372</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFE5E7EB</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Summe Download</SensorName>
+    <SensorType>HwInfo</SensorType>
+    <Id>4026591744</Id>
+    <Instance>3</Instance>
+    <EntryId>134217728</EntryId>
+    <LibreSensorId />
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit> MB</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>true</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>↑</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>416</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFE5E7EB</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Summe Upload</SensorName>
+    <SensorType>HwInfo</SensorType>
+    <Id>4026591744</Id>
+    <Instance>3</Instance>
+    <EntryId>134217729</EntryId>
+    <LibreSensorId />
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit> MB</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>true</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>NETZ · LIVE</Name>
+    <Hidden>false</Hidden>
+    <X>504</X>
+    <Y>340</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>↓</Name>
+    <Hidden>false</Hidden>
+    <X>504</X>
+    <Y>372</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFE5E7EB</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Aktuelle Download-Rate</SensorName>
+    <SensorType>HwInfo</SensorType>
+    <Id>4026591744</Id>
+    <Instance>3</Instance>
+    <EntryId>134217730</EntryId>
+    <LibreSensorId />
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit> MB/s</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>true</OverridePrecision>
+    <Precision>1</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1024</MultiplicationModifier>
+    <DivisionToggle>true</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>↑</Name>
+    <Hidden>false</Hidden>
+    <X>504</X>
+    <Y>416</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFE5E7EB</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Aktuelle Upload-Rate</SensorName>
+    <SensorType>HwInfo</SensorType>
+    <Id>4026591744</Id>
+    <Instance>3</Instance>
+    <EntryId>134217731</EntryId>
+    <LibreSensorId />
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit> MB/s</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>true</OverridePrecision>
+    <Precision>1</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1024</MultiplicationModifier>
+    <DivisionToggle>true</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>SPEICHER</Name>
+    <Hidden>false</Hidden>
+    <X>1700</X>
+    <Y>340</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>C:</Name>
+    <Hidden>false</Hidden>
+    <X>1700</X>
+    <Y>372</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFE5E7EB</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>C: frei</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/drives/c_free</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>D:</Name>
+    <Hidden>false</Hidden>
+    <X>1700</X>
+    <Y>416</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFE5E7EB</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>D: frei</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/drives/d_free</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>LEISTUNG</Name>
+    <Hidden>false</Hidden>
+    <X>2108</X>
+    <Y>340</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>CPU</Name>
+    <Hidden>false</Hidden>
+    <X>2108</X>
+    <Y>372</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFE5E7EB</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>CPU Package Power</SensorName>
+    <SensorType>HwInfo</SensorType>
+    <Id>4026542592</Id>
+    <Instance>0</Instance>
+    <EntryId>83886080</EntryId>
+    <LibreSensorId />
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit> W</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>true</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>GPU</Name>
+    <Hidden>false</Hidden>
+    <X>2108</X>
+    <Y>416</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFE5E7EB</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>GPU Power</SensorName>
+    <SensorType>HwInfo</SensorType>
+    <Id>3758104576</Id>
+    <Instance>0</Instance>
+    <EntryId>83886080</EntryId>
+    <LibreSensorId />
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit> W</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>true</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="ClockDisplayItem">
+    <Name>Clock</Name>
+    <Hidden>false</Hidden>
+    <X>1077</X>
+    <Y>52</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>112</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>true</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>126</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <Format>HH</Format>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>:</Name>
+    <Hidden>false</Hidden>
+    <X>1197</X>
+    <Y>52</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>112</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="ClockDisplayItem">
+    <Name>Clock</Name>
+    <Hidden>false</Hidden>
+    <X>1217</X>
+    <Y>52</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>112</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>true</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>126</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <Format>mm</Format>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>:</Name>
+    <Hidden>false</Hidden>
+    <X>1338</X>
+    <Y>52</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>112</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="ClockDisplayItem">
+    <Name>Clock</Name>
+    <Hidden>false</Hidden>
+    <X>1358</X>
+    <Y>52</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>112</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>true</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>126</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <Format>ss</Format>
+  </DisplayItem>
+  <DisplayItem xsi:type="ClockDisplayItem">
+    <Name>Clock</Name>
+    <Hidden>false</Hidden>
+    <X>880</X>
+    <Y>206</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>40</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFD1D5DB</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>true</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>800</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <Format>ddd, dd.MM.yyyy</Format>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>UPTIME</Name>
+    <Hidden>false</Hidden>
+    <X>1264</X>
+    <Y>268</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Formatted</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/system-info-plugin/uptime/formatted</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>·</Name>
+    <Hidden>false</Hidden>
+    <X>1274</X>
+    <Y>268</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>IP</Name>
+    <Hidden>false</Hidden>
+    <X>1292</X>
+    <Y>268</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>IPv4 Address</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/network-info-plugin/{00000000-0000-0000-0000-000000000000}/ipv4-0</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Frames Per Second</Name>
+    <Hidden>false</Hidden>
+    <X>1030</X>
+    <Y>318</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>72</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FF000000</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>true</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>500</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Frames Per Second</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/fps-plugin/fps/fps</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#FFFFFFFF</Threshold1Color>
+    <Threshold2>1</Threshold2>
+    <Threshold2Color>#FFFFFFFF</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> FPS</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>true</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorImageDisplayItem">
+    <Name>FPS-Abdeckung</Name>
+    <Hidden>false</Hidden>
+    <X>1020</X>
+    <Y>310</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>
+    <Type>FILE</Type>
+    <ReadOnly>false</ReadOnly>
+    <FilePath>fps-abdeckung.png</FilePath>
+    <RelativePath>true</RelativePath>
+    <Cache>true</Cache>
+    <Scale>100</Scale>
+    <Layer>false</Layer>
+    <LayerColor>#00FFFFFF</LayerColor>
+    <ShowPanel>false</ShowPanel>
+    <Volume>0</Volume>
+    <Width>520</Width>
+    <Height>112</Height>
+    <_valueType>NOW</_valueType>
+    <SensorName>FPS ausblenden</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/game/fps_hidden</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>1</Threshold1>
+    <Threshold2>1</Threshold2>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Quelle</Name>
+    <Hidden>false</Hidden>
+    <X>1020</X>
+    <Y>340</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>true</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>520</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Quelle</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/music/source</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Titel</Name>
+    <Hidden>false</Hidden>
+    <X>1000</X>
+    <Y>372</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>true</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>560</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Titel</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/music/title</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Interpret</Name>
+    <Hidden>false</Hidden>
+    <X>1000</X>
+    <Y>416</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>34</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFC8CCD2</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>true</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>560</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Interpret</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/music/artist</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Position</Name>
+    <Hidden>false</Hidden>
+    <X>1020</X>
+    <Y>471</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>16</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Position</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/music/position</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Dauer</Name>
+    <Hidden>false</Hidden>
+    <X>1540</X>
+    <Y>471</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>16</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Dauer</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/music/duration</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="BarDisplayItem">
+    <Name>Musik-Spur</Name>
+    <Hidden>false</Hidden>
+    <X>1020</X>
+    <Y>465</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <_valueType>NOW</_valueType>
+    <SensorName>Wiedergabe aktiv</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/music/active</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <MinValue>0</MinValue>
+    <MaxValue>1</MaxValue>
+    <AutoValue>false</AutoValue>
+    <Width>520</Width>
+    <Height>3</Height>
+    <FlipX>false</FlipX>
+    <Frame>false</Frame>
+    <FrameColor>#00000000</FrameColor>
+    <Background>true</Background>
+    <BackgroundColor>#00000000</BackgroundColor>
+    <Color>#FF3A3F47</Color>    <CornerRadius>1</CornerRadius>
+    <Gradient>false</Gradient>
+    <GradientColor>#FF3B3B3B</GradientColor>
+  </DisplayItem>
+  <DisplayItem xsi:type="BarDisplayItem">
+    <Name>Musik-Fortschritt</Name>
+    <Hidden>false</Hidden>
+    <X>1020</X>
+    <Y>465</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <_valueType>NOW</_valueType>
+    <SensorName>Fortschritt</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/music/progress</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <MinValue>0</MinValue>
+    <MaxValue>100</MaxValue>
+    <AutoValue>false</AutoValue>
+    <Width>520</Width>
+    <Height>3</Height>
+    <FlipX>false</FlipX>
+    <Frame>false</Frame>
+    <FrameColor>#00000000</FrameColor>
+    <Background>true</Background>
+    <BackgroundColor>#00000000</BackgroundColor>
+    <Color>#FFB8BEC6</Color>    <CornerRadius>1</CornerRadius>
+    <Gradient>false</Gradient>
+    <GradientColor>#FF3B3B3B</GradientColor>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>LÜFTER</Name>
+    <Hidden>false</Hidden>
+    <X>1700</X>
+    <Y>96</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>AIO</Name>
+    <Hidden>false</Hidden>
+    <X>1700</X>
+    <Y>143</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>26</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Fan #6</Name>
+    <Hidden>false</Hidden>
+    <X>1990</X>
+    <Y>128</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>40</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Fan #6</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/lpc/nct6798d/0/fan/5</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> RPM</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>GPU</Name>
+    <Hidden>false</Hidden>
+    <X>1700</X>
+    <Y>197</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>26</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>GPU Fan 1</Name>
+    <Hidden>false</Hidden>
+    <X>1990</X>
+    <Y>182</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>40</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>GPU Fan 1</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/gpu-nvidia/0/fan/1</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> RPM</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>CASE</Name>
+    <Hidden>false</Hidden>
+    <X>1700</X>
+    <Y>251</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>26</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Fan #2</Name>
+    <Hidden>false</Hidden>
+    <X>1990</X>
+    <Y>236</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>40</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Fan #2</SensorName>
+    <SensorType>Libre</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId>/lpc/nct6798d/0/fan/1</LibreSensorId>
+    <PluginSensorId />
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> RPM</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Temperatur</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>30</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFB8BEC6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Temperatur</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/room/temp</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> °C</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>true</OverridePrecision>
+    <Precision>1</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>·</Name>
+    <Hidden>false</Hidden>
+    <X>180</X>
+    <Y>30</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFB8BEC6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="BarDisplayItem">
+    <Name>Fenster-Punkt</Name>
+    <Hidden>false</Hidden>
+    <X>198</X>
+    <Y>40</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <_valueType>NOW</_valueType>
+    <SensorName>Fenster offen</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/room/window_open</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <MinValue>0</MinValue>
+    <MaxValue>1</MaxValue>
+    <AutoValue>false</AutoValue>
+    <Width>10</Width>
+    <Height>10</Height>
+    <FlipX>false</FlipX>
+    <Frame>false</Frame>
+    <FrameColor>#00000000</FrameColor>
+    <Background>true</Background>
+    <BackgroundColor>#FF4ADE80</BackgroundColor>
+    <Color>#FFF87171</Color>    <CornerRadius>4</CornerRadius>
+    <Gradient>false</Gradient>
+    <GradientColor>#FF3B3B3B</GradientColor>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>FENSTER</Name>
+    <Hidden>false</Hidden>
+    <X>216</X>
+    <Y>30</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFB8BEC6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Fenster</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/room/window</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Status</Name>
+    <Hidden>false</Hidden>
+    <X>360</X>
+    <Y>30</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Status</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/room/status</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit />
+    <OverrideUnit>false</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>NAS</Name>
+    <Hidden>false</Hidden>
+    <X>1250</X>
+    <Y>30</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFB8BEC6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="BarDisplayItem">
+    <Name>NAS-Punkt</Name>
+    <Hidden>false</Hidden>
+    <X>1300</X>
+    <Y>40</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <_valueType>NOW</_valueType>
+    <SensorName>NAS Problem</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/nas/problem</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <MinValue>0</MinValue>
+    <MaxValue>1</MaxValue>
+    <AutoValue>false</AutoValue>
+    <Width>10</Width>
+    <Height>10</Height>
+    <FlipX>false</FlipX>
+    <Frame>false</Frame>
+    <FrameColor>#00000000</FrameColor>
+    <Background>true</Background>
+    <BackgroundColor>#FF4ADE80</BackgroundColor>
+    <Color>#FFF87171</Color>    <CornerRadius>4</CornerRadius>
+    <Gradient>false</Gradient>
+    <GradientColor>#FF3B3B3B</GradientColor>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>SAMSUNG 3440 × 1440   ·   XENON 2560 × 720</Name>
+    <Hidden>false</Hidden>
+    <X>2464</X>
+    <Y>30</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFB8BEC6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>WETTER · CITY</Name>
+    <Hidden>false</Hidden>
+    <X>2464</X>
+    <Y>96</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>22</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>Temperature</Name>
+    <Hidden>false</Hidden>
+    <X>2352</X>
+    <Y>116</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>120</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFFFFFFF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Temperature</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/weather-plugin/city/temp</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>false</ShowName>
+    <Unit> °C</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="HttpImageDisplayItem">
+    <Name>Weather Icon URL</Name>
+    <Hidden>false</Hidden>
+    <X>2364</X>
+    <Y>136</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>URL</Type>
+    <ReadOnly>true</ReadOnly>
+    <RelativePath>false</RelativePath>
+    <HttpUrl>https://openweathermap.org/img/wn/01d@2x.png</HttpUrl>
+    <Cache>true</Cache>
+    <Scale>100</Scale>
+    <Layer>false</Layer>
+    <LayerColor>#00FFFFFF</LayerColor>
+    <ShowPanel>false</ShowPanel>
+    <Volume>0</Volume>
+    <Width>100</Width>
+    <Height>100</Height>
+    <_valueType>NOW</_valueType>
+    <SensorName>Weather Icon URL</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/weather-plugin/city/weather_icon_url</PluginSensorId>
+    <ValueType>NOW</ValueType>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>↓</Name>
+    <Hidden>false</Hidden>
+    <X>2464</X>
+    <Y>290</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>28</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFC8CCD2</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Minimum Temperature</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/weather-plugin/city/min_temp</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit>°</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="SensorDisplayItem">
+    <Name>↑</Name>
+    <Hidden>false</Hidden>
+    <X>2380</X>
+    <Y>290</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>28</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFC8CCD2</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle>Light</FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>    <_valueType>NOW</_valueType>
+    <SensorName>Maximum Temperature</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/weather-plugin/city/max_temp</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>0</Threshold1>
+    <Threshold1Color>#000000</Threshold1Color>
+    <Threshold2>0</Threshold2>
+    <Threshold2Color>#000000</Threshold2Color>
+    <ShowName>true</ShowName>
+    <Unit>°</Unit>
+    <OverrideUnit>true</OverrideUnit>
+    <ShowUnit>true</ShowUnit>
+    <OverridePrecision>false</OverridePrecision>
+    <Precision>0</Precision>
+    <AdditionModifier>0</AdditionModifier>
+    <AbsoluteAddition>true</AbsoluteAddition>
+    <MultiplicationModifier>1</MultiplicationModifier>
+    <DivisionToggle>false</DivisionToggle>
+  </DisplayItem>
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Trennlinie</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>466</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Rectangle</Type>
+    <Width>2368</Width>
+    <Height>1</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF1C1F24</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF1C1F24</GradientColor>
+    <GradientColor2>#FF1C1F24</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Legende GPU</Name>
+    <Hidden>false</Hidden>
+    <X>2214</X>
+    <Y>492</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Ellipse</Type>
+    <Width>10</Width>
+    <Height>10</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF4ADE80</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF4ADE80</GradientColor>
+    <GradientColor2>#FF4ADE80</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>GPU-TEMP</Name>
+    <Hidden>false</Hidden>
+    <X>2230</X>
+    <Y>482</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>20</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Legende CPU</Name>
+    <Hidden>false</Hidden>
+    <X>2350</X>
+    <Y>492</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Ellipse</Type>
+    <Width>10</Width>
+    <Height>10</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF60A5FA</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF60A5FA</GradientColor>
+    <GradientColor2>#FF60A5FA</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>CPU-TEMP</Name>
+    <Hidden>false</Hidden>
+    <X>2366</X>
+    <Y>482</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>20</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FFA8AEB6</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>false</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="GraphDisplayItem">
+    <Name>GPU-Temp Graph</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>520</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <_valueType>NOW</_valueType>
+    <SensorName>GPU Temp (geglaettet)</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/graph/gpu_temp</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <MinValue>0</MinValue>
+    <MaxValue>100</MaxValue>
+    <AutoValue>false</AutoValue>
+    <Width>2368</Width>
+    <Height>160</Height>
+    <FlipX>false</FlipX>
+    <Frame>false</Frame>
+    <FrameColor>#00000000</FrameColor>
+    <Background>false</Background>
+    <BackgroundColor>#00000000</BackgroundColor>
+    <Color>#FF4ADE80</Color>    <Type>LINE</Type>
+    <Thickness>2</Thickness>
+    <Step>2</Step>
+    <Fill>false</Fill>
+    <FillColor>#00000000</FillColor>
+  </DisplayItem>
+  <DisplayItem xsi:type="GraphDisplayItem">
+    <Name>CPU-Temp Graph</Name>
+    <Hidden>false</Hidden>
+    <X>96</X>
+    <Y>520</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <_valueType>NOW</_valueType>
+    <SensorName>CPU Package (geglaettet)</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/graph/cpu_temp</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <MinValue>0</MinValue>
+    <MaxValue>100</MaxValue>
+    <AutoValue>false</AutoValue>
+    <Width>2368</Width>
+    <Height>160</Height>
+    <FlipX>false</FlipX>
+    <Frame>false</Frame>
+    <FrameColor>#00000000</FrameColor>
+    <Background>false</Background>
+    <BackgroundColor>#00000000</BackgroundColor>
+    <Color>#FF60A5FA</Color>    <Type>LINE</Type>
+    <Thickness>2</Thickness>
+    <Step>2</Step>
+    <Fill>false</Fill>
+    <FillColor>#00000000</FillColor>
+  </DisplayItem>
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Skala 100 links</Name>
+    <Hidden>false</Hidden>
+    <X>70</X>
+    <Y>520</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Rectangle</Type>
+    <Width>18</Width>
+    <Height>2</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF3A3F47</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF3A3F47</GradientColor>
+    <GradientColor2>#FF3A3F47</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Skala 100 rechts</Name>
+    <Hidden>false</Hidden>
+    <X>2472</X>
+    <Y>520</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Rectangle</Type>
+    <Width>18</Width>
+    <Height>2</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF3A3F47</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF3A3F47</GradientColor>
+    <GradientColor2>#FF3A3F47</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>100°</Name>
+    <Hidden>false</Hidden>
+    <X>64</X>
+    <Y>510</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>16</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FF9CA3AF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Skala 50 links</Name>
+    <Hidden>false</Hidden>
+    <X>70</X>
+    <Y>599</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Rectangle</Type>
+    <Width>18</Width>
+    <Height>2</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF3A3F47</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF3A3F47</GradientColor>
+    <GradientColor2>#FF3A3F47</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Skala 50 rechts</Name>
+    <Hidden>false</Hidden>
+    <X>2472</X>
+    <Y>599</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Rectangle</Type>
+    <Width>18</Width>
+    <Height>2</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF3A3F47</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF3A3F47</GradientColor>
+    <GradientColor2>#FF3A3F47</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>50°</Name>
+    <Hidden>false</Hidden>
+    <X>64</X>
+    <Y>589</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>16</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FF9CA3AF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Skala 0 links</Name>
+    <Hidden>false</Hidden>
+    <X>70</X>
+    <Y>678</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Rectangle</Type>
+    <Width>18</Width>
+    <Height>2</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF3A3F47</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF3A3F47</GradientColor>
+    <GradientColor2>#FF3A3F47</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="ShapeDisplayItem">
+    <Name>Skala 0 rechts</Name>
+    <Hidden>false</Hidden>
+    <X>2472</X>
+    <Y>678</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Type>Rectangle</Type>
+    <Width>18</Width>
+    <Height>2</Height>
+    <CornerRadius>0</CornerRadius>
+    <ShowFrame>false</ShowFrame>
+    <FrameThickness>0</FrameThickness>
+    <FrameColor>#00000000</FrameColor>
+    <ShowFill>true</ShowFill>
+    <FillColor>#FF3A3F47</FillColor>
+    <ShowGradient>false</ShowGradient>
+    <GradientColor>#FF3A3F47</GradientColor>
+    <GradientColor2>#FF3A3F47</GradientColor2>
+    <GradientType>Linear</GradientType>
+    <GradientAngle>0</GradientAngle>
+    <GradientAnimationSpeed>0</GradientAnimationSpeed>
+  </DisplayItem>
+  <DisplayItem xsi:type="TextDisplayItem">
+    <Name>0°</Name>
+    <Hidden>false</Hidden>
+    <X>64</X>
+    <Y>668</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>    <Font>Segoe UI</Font>
+    <FontSize>16</FontSize>
+    <Bold>false</Bold>
+    <Italic>false</Italic>
+    <Underline>false</Underline>
+    <Strikeout>false</Strikeout>
+    <Color>#FF9CA3AF</Color>
+    <Uppercase>false</Uppercase>
+    <FontStyle></FontStyle>
+    <RightAlign>true</RightAlign>
+    <CenterAlign>false</CenterAlign>
+    <Wrap>true</Wrap>
+    <Ellipsis>true</Ellipsis>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Marquee>false</Marquee>
+    <MarqueeSpeed>50</MarqueeSpeed>
+    <MarqueeSpacing>40</MarqueeSpacing>  </DisplayItem>
+  <DisplayItem xsi:type="SensorImageDisplayItem">
+    <Name>Alert-Rahmen</Name>
+    <Hidden>false</Hidden>
+    <X>0</X>
+    <Y>0</Y>
+    <IsLocked>false</IsLocked>
+    <Rotation>0</Rotation>
+    <Type>FILE</Type>
+    <ReadOnly>false</ReadOnly>
+    <FilePath>alert-frame.png</FilePath>
+    <RelativePath>true</RelativePath>
+    <Cache>true</Cache>
+    <Scale>100</Scale>
+    <Layer>false</Layer>
+    <LayerColor>#00FFFFFF</LayerColor>
+    <ShowPanel>false</ShowPanel>
+    <Volume>0</Volume>
+    <Width>2560</Width>
+    <Height>720</Height>
+    <_valueType>NOW</_valueType>
+    <SensorName>Alert Blinken</SensorName>
+    <SensorType>Plugin</SensorType>
+    <Id>0</Id>
+    <Instance>0</Instance>
+    <EntryId>0</EntryId>
+    <LibreSensorId />
+    <PluginSensorId>/homeassistant-plugin/alert/blink</PluginSensorId>
+    <ValueType>NOW</ValueType>
+    <Threshold1>1</Threshold1>
+    <Threshold2>1</Threshold2>
+  </DisplayItem>
+</ArrayOfDisplayItem>
