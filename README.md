@@ -1,7 +1,7 @@
-# InfoPanel Xenon Edge Dashboards
+# InfoPanel Corsair Xeneon Edge Dashboards
 
-Drei Dashboards für [InfoPanel](https://github.com/habibrehmansg/infopanel) auf einem **2560 × 720** Leisten-Display (z. B. Xenon Edge), dazu ein kleines Hilfs-Plugin.
-Three dashboards for [InfoPanel](https://github.com/habibrehmansg/infopanel) on a **2560 × 720** bar display (e.g. Xenon Edge), plus a small helper plugin.
+Drei Dashboards für [InfoPanel](https://github.com/habibrehmansg/infopanel) auf einem **2560 × 720** Leisten-Display (z. B. Corsair Xeneon Edge), dazu ein kleines Hilfs-Plugin.
+Three dashboards for [InfoPanel](https://github.com/habibrehmansg/infopanel) on a **2560 × 720** bar display (e.g. Corsair Xeneon Edge), plus a small helper plugin.
 
 **[Deutsch](#deutsch)** · **[English](#english)**
 
