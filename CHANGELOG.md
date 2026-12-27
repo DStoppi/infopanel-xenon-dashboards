@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2 – 2026-12-27
+- Clean 2026: equalizer bars now stand on the divider line and only rise upwards / Equalizer-Balken stehen jetzt auf der Trennlinie und schlagen nur nach oben aus
+
 ## 1.1.1 – 2026-12-27
 - Clean 2026: SPEICHER and LEISTUNG moved right, mirroring NETZ · SESSION / NETZ · LIVE / SPEICHER und LEISTUNG nach rechts verschoben, spiegelbildlich zu NETZ
 
