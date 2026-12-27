@@ -1,8 +1,9 @@
 # InfoPanel Xenon Edge Dashboards
 
+Drei Dashboards für [InfoPanel](https://github.com/habibrehmansg/infopanel) auf einem **2560 × 720** Leisten-Display (z. B. Xenon Edge), dazu ein kleines Hilfs-Plugin.
 Three dashboards for [InfoPanel](https://github.com/habibrehmansg/infopanel) on a **2560 × 720** bar display (e.g. Xenon Edge), plus a small helper plugin.
 
-**[English](#english)** · **[Deutsch](#deutsch)**
+**[Deutsch](#deutsch)** · **[English](#english)**
 
 **Clean 2026**
 ![Clean 2026](images/clean-2026.png)
@@ -13,81 +14,11 @@ Three dashboards for [InfoPanel](https://github.com/habibrehmansg/infopanel) on 
 **Bento**
 ![Bento](images/bento.png)
 
+> Beispielbilder mit Demo-Werten (IP, Stadt, Lied). Neuerungen: siehe [CHANGELOG.md](CHANGELOG.md).
 > Example pictures use demo values (IP, city, song). See [CHANGELOG.md](CHANGELOG.md) for what is new.
 >
+> **Teilweise mit KI (Claude) erstellt**: Design, Plugin-Code und Dokumentation. Ideen, Auswahl und Feedback vom Autor.
 > **Partly created with AI (Claude)**: design, plugin code and documentation. Ideas, choices and feedback by the author.
-
----
-
-## English
-
-### Features
-- Clock that does not "jump" (hours, minutes and seconds are fixed-width fields)
-- CPU / GPU temperature, load and power, RAM, volume + current audio device, fans, network (session MB and live MB/s), free space C:/D:, weather
-- Smoothed CPU/GPU temperature graph with a 0 / 50 / 100 °C scale
-- **FPS counter only while a real game is in the foreground** (hidden in browser, desktop, launchers)
-- "Now playing": title, artist and progress from Spotify, YouTube in the browser and other apps (Windows media controls), shows the real source (APPLE MUSIC / YOUTUBE / YOUTUBE MUSIC instead of CHROME)
-- **New in 1.1 (Clean 2026):** touch/click buttons under the progress bar: 👎 ⏮ ⏯ ⏭ 👍. Like/Dislike for YouTube, YouTube Music and Apple Music in Chrome (via the included Chrome extension) and the thumbs also show an existing rating
-- Status dot: green = playing, red = paused ("PAUSIERT"); the music block stays visible while paused (hidden only during games)
-- CPU/GPU temperature turns **yellow from 80 °C** and **red from 90 °C**
-- **Cover colour glow** behind the music block (8 colours from the album cover, silver-blue for grey covers) and a soft **equalizer** in the same colour (WASAPI loopback of the default output, no extra install, off while paused or gaming)
-- Soft gradient fill under the temperature graphs, all labels in white for better readability, 30 FPS
-- Optional Home Assistant: room temperature, window contact (red/green dot), NAS status dot, red **blinking alert frame** when an automation runs
-
-### Requirements
-- InfoPanel **1.3.1+**: https://github.com/habibrehmansg/infopanel (the bundled *InfoPanel.Extras* plugins provide clock, network info, system info, volume and weather)
-- **HWiNFO64** with *Shared Memory Support* enabled: https://www.hwinfo.com (free version: shared memory stops after 12 h)
-- **InfoPanel Simple FPS** plugin by F3NN3X / Themely.dev for the FPS counter: https://themely.dev (not included)
-- .NET 8 Desktop Runtime x64
-- Font: Segoe UI (comes with Windows)
-- Optional: Home Assistant
-
-### Installation
-1. **Exit InfoPanel** via its tray icon (right-click > Exit). It usually runs as administrator, so closing the window is not enough.
-2. **Plugin**: download `InfoPanel.HomeAssistant.zip` from [Releases](../../releases) (or build it, see below) and extract it to
-   `C:\ProgramData\InfoPanel\plugins\InfoPanel.HomeAssistant\`. If Windows blocks the DLLs: right-click > Properties > Unblock.
-3. Copy `config.example.ini` to `config.ini` in that folder and fill it in (see below).
-4. Start InfoPanel. **Import** a profile: Profiles > Import > `profiles/<name>/<name>.infopanel`.
-5. In the profile settings choose your 2560 × 720 display (position 0,0, size 2560 × 720), keep font scale 1, switch **Active** on and other profiles off.
-6. Optional, for a smooth equalizer: InfoPanel settings > target frame rate **30**.
-7. Optional, Like/Dislike in Chrome: open `chrome://extensions`, switch on **Developer mode**, **Load unpacked** > choose the `chrome-extension` folder. Reload open YouTube / Apple Music tabs (F5). The extension only talks to `127.0.0.1:52817`. Media buttons (⏮ ⏯ ⏭) work without it. Clicks on the panel are detected with a mouse hook; map your touchscreen to the panel with Windows "Calibrate the screen for pen or touch input" if touches land on the wrong monitor.
-
-### config.ini
-| Section | What |
-|---|---|
-| `[HomeAssistant]` | `Url` (e.g. `http://homeassistant.local:8123`), `Token` = long-lived access token (HA: your user > Security > Long-lived access tokens). Never share it. |
-| `[Room]` | `Temperatur` = temperature sensor entity, `Fenster` = window/door `binary_sensor` |
-| `[Alert]` | `Automation` = automation entity. Each time it runs, a red frame blinks for `Dauer` seconds. Empty = off. Test: create an empty file `alert-test` next to the DLL. |
-| `[NAS]` | lines `entity_id = expected state`; all match = green dot, otherwise red |
-| `[Graph]` | `Glaettung` = smoothing in seconds; `GPU`/`CPU` = HWiNFO source `SensorID:Instance:EntryID` |
-| `[Like]` | `Aktiv = nein` turns Like/Dislike and the media buttons off, `Port` must match the Chrome extension (default 52817) |
-| `[Spiele]` | game detection: known game folders (Steam, Epic, Xbox, GOG, Riot, EA, Ubisoft, Battle.net, Rockstar …) work automatically; `Spiele` = extra exe names, `Ausnahmen` = never games, `Ordner` = extra game folders |
-
-The file is re-read automatically. Without Home Assistant everything else still works.
-
-### Re-assign sensors (every PC is different)
-Click an item in InfoPanel and pick the sensor again if it shows `-` or wrong values. InfoPanel matches HWiNFO sensors by name on import, but check:
-- **CPU / GPU**: HWiNFO *CPU Package*, *CPU Package Power*, *GPU Temperature*, *GPU Core Load*, *GPU Power*
-- **Network**: HWiNFO *Network: <your adapter>* – Total DL/UP and Current DL/UP rate. **0 KB/s = wrong adapter.**
-- **IP**: Network Info plugin – choose your adapter (the files contain a placeholder)
-- **Fans**: your AIO / GPU / case fan
-- **Weather**: set city and OpenWeatherMap key in `C:\Program Files (x86)\InfoPanel\plugins\InfoPanel.Extras\InfoPanel.Extras.dll.ini`, then re-select temperature, max, min and icon for your city
-- **Texts**: resolution texts are plain text; labels are German (STUBE = living room, FENSTER = window, LÜFTER = fans, SPEICHER = storage, LEISTUNG = power, WETTER = weather, NETZ = network) – rename as you like
-
-### Troubleshooting
-- Network shows 0 KB/s → wrong adapter
-- FPS never show → Simple FPS installed? Game in a known folder? Otherwise add its exe name to `Spiele`
-- Room / NAS shows `-` or red → check Url, Token and entity IDs (HA > Developer tools > States)
-- Bento tiles missing → import the `.infopanel` file again (images are inside)
-- After replacing the DLL: exit InfoPanel via the tray icon and start it again
-- Thumbs stay grey / likes do nothing → after loading or updating the extension press F5 in the music tab; check `[Like]` is not `Aktiv = nein`
-
-### Build the plugin
-Requires the .NET 8 SDK and an installed InfoPanel (for `InfoPanel.Plugins.dll`):
-```
-dotnet build plugin/InfoPanel.HomeAssistant.csproj -c Release -o out
-```
-Different InfoPanel folder: add `-p:InfoPanelDir="D:\Path\To\InfoPanel"`. Copy everything from `out` to the plugin folder.
 
 ---
 
@@ -161,7 +92,77 @@ dotnet build plugin/InfoPanel.HomeAssistant.csproj -c Release -o out
 ```
 Anderer InfoPanel-Ordner: `-p:InfoPanelDir="D:\Pfad\zu\InfoPanel"` anhängen. Alles aus `out` in den Plugin-Ordner kopieren.
 
-> **Teilweise mit KI (Claude) erstellt**: Design, Plugin-Code und Dokumentation. Ideen, Auswahl und Feedback vom Autor.
+---
 
-## License
-MIT – see [LICENSE](LICENSE). InfoPanel, HWiNFO and Simple FPS belong to their respective authors.
+## English
+
+### Features
+- Clock that does not "jump" (hours, minutes and seconds are fixed-width fields)
+- CPU / GPU temperature, load and power, RAM, volume + current audio device, fans, network (session MB and live MB/s), free space C:/D:, weather
+- Smoothed CPU/GPU temperature graph with a 0 / 50 / 100 °C scale
+- **FPS counter only while a real game is in the foreground** (hidden in browser, desktop, launchers)
+- "Now playing": title, artist and progress from Spotify, YouTube in the browser and other apps (Windows media controls), shows the real source (APPLE MUSIC / YOUTUBE / YOUTUBE MUSIC instead of CHROME)
+- **New in 1.1 (Clean 2026):** touch/click buttons under the progress bar: 👎 ⏮ ⏯ ⏭ 👍. Like/Dislike for YouTube, YouTube Music and Apple Music in Chrome (via the included Chrome extension) and the thumbs also show an existing rating
+- Status dot: green = playing, red = paused ("PAUSIERT"); the music block stays visible while paused (hidden only during games)
+- CPU/GPU temperature turns **yellow from 80 °C** and **red from 90 °C**
+- **Cover colour glow** behind the music block (8 colours from the album cover, silver-blue for grey covers) and a soft **equalizer** in the same colour (WASAPI loopback of the default output, no extra install, off while paused or gaming)
+- Soft gradient fill under the temperature graphs, all labels in white for better readability, 30 FPS
+- Optional Home Assistant: room temperature, window contact (red/green dot), NAS status dot, red **blinking alert frame** when an automation runs
+
+### Requirements
+- InfoPanel **1.3.1+**: https://github.com/habibrehmansg/infopanel (the bundled *InfoPanel.Extras* plugins provide clock, network info, system info, volume and weather)
+- **HWiNFO64** with *Shared Memory Support* enabled: https://www.hwinfo.com (free version: shared memory stops after 12 h)
+- **InfoPanel Simple FPS** plugin by F3NN3X / Themely.dev for the FPS counter: https://themely.dev (not included)
+- .NET 8 Desktop Runtime x64
+- Font: Segoe UI (comes with Windows)
+- Optional: Home Assistant
+
+### Installation
+1. **Exit InfoPanel** via its tray icon (right-click > Exit). It usually runs as administrator, so closing the window is not enough.
+2. **Plugin**: download `InfoPanel.HomeAssistant.zip` from [Releases](../../releases) (or build it, see below) and extract it to
+   `C:\ProgramData\InfoPanel\plugins\InfoPanel.HomeAssistant\`. If Windows blocks the DLLs: right-click > Properties > Unblock.
+3. Copy `config.example.ini` to `config.ini` in that folder and fill it in (see below).
+4. Start InfoPanel. **Import** a profile: Profiles > Import > `profiles/<name>/<name>.infopanel`.
+5. In the profile settings choose your 2560 × 720 display (position 0,0, size 2560 × 720), keep font scale 1, switch **Active** on and other profiles off.
+6. Optional, for a smooth equalizer: InfoPanel settings > target frame rate **30**.
+7. Optional, Like/Dislike in Chrome: open `chrome://extensions`, switch on **Developer mode**, **Load unpacked** > choose the `chrome-extension` folder. Reload open YouTube / Apple Music tabs (F5). The extension only talks to `127.0.0.1:52817`. Media buttons (⏮ ⏯ ⏭) work without it. Clicks on the panel are detected with a mouse hook; map your touchscreen to the panel with Windows "Calibrate the screen for pen or touch input" if touches land on the wrong monitor.
+
+### config.ini
+| Section | What |
+|---|---|
+| `[HomeAssistant]` | `Url` (e.g. `http://homeassistant.local:8123`), `Token` = long-lived access token (HA: your user > Security > Long-lived access tokens). Never share it. |
+| `[Room]` | `Temperatur` = temperature sensor entity, `Fenster` = window/door `binary_sensor` |
+| `[Alert]` | `Automation` = automation entity. Each time it runs, a red frame blinks for `Dauer` seconds. Empty = off. Test: create an empty file `alert-test` next to the DLL. |
+| `[NAS]` | lines `entity_id = expected state`; all match = green dot, otherwise red |
+| `[Graph]` | `Glaettung` = smoothing in seconds; `GPU`/`CPU` = HWiNFO source `SensorID:Instance:EntryID` |
+| `[Like]` | `Aktiv = nein` turns Like/Dislike and the media buttons off, `Port` must match the Chrome extension (default 52817) |
+| `[Spiele]` | game detection: known game folders (Steam, Epic, Xbox, GOG, Riot, EA, Ubisoft, Battle.net, Rockstar …) work automatically; `Spiele` = extra exe names, `Ausnahmen` = never games, `Ordner` = extra game folders |
+
+The file is re-read automatically. Without Home Assistant everything else still works.
+
+### Re-assign sensors (every PC is different)
+Click an item in InfoPanel and pick the sensor again if it shows `-` or wrong values. InfoPanel matches HWiNFO sensors by name on import, but check:
+- **CPU / GPU**: HWiNFO *CPU Package*, *CPU Package Power*, *GPU Temperature*, *GPU Core Load*, *GPU Power*
+- **Network**: HWiNFO *Network: <your adapter>* – Total DL/UP and Current DL/UP rate. **0 KB/s = wrong adapter.**
+- **IP**: Network Info plugin – choose your adapter (the files contain a placeholder)
+- **Fans**: your AIO / GPU / case fan
+- **Weather**: set city and OpenWeatherMap key in `C:\Program Files (x86)\InfoPanel\plugins\InfoPanel.Extras\InfoPanel.Extras.dll.ini`, then re-select temperature, max, min and icon for your city
+- **Texts**: resolution texts are plain text; labels are German (STUBE = living room, FENSTER = window, LÜFTER = fans, SPEICHER = storage, LEISTUNG = power, WETTER = weather, NETZ = network) – rename as you like
+
+### Troubleshooting
+- Network shows 0 KB/s → wrong adapter
+- FPS never show → Simple FPS installed? Game in a known folder? Otherwise add its exe name to `Spiele`
+- Room / NAS shows `-` or red → check Url, Token and entity IDs (HA > Developer tools > States)
+- Bento tiles missing → import the `.infopanel` file again (images are inside)
+- After replacing the DLL: exit InfoPanel via the tray icon and start it again
+- Thumbs stay grey / likes do nothing → after loading or updating the extension press F5 in the music tab; check `[Like]` is not `Aktiv = nein`
+
+### Build the plugin
+Requires the .NET 8 SDK and an installed InfoPanel (for `InfoPanel.Plugins.dll`):
+```
+dotnet build plugin/InfoPanel.HomeAssistant.csproj -c Release -o out
+```
+Different InfoPanel folder: add `-p:InfoPanelDir="D:\Path\To\InfoPanel"`. Copy everything from `out` to the plugin folder.
+
+## Lizenz / License
+MIT – siehe / see [LICENSE](LICENSE). InfoPanel, HWiNFO und Simple FPS gehören ihren jeweiligen Autoren / belong to their respective authors.
