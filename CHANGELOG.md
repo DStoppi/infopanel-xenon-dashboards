@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.3 – 2026-12-27
+- Clean 2026: SPEICHER and LEISTUNG back in place; NETZ · SESSION and NETZ · LIVE moved 200 px towards the centre for symmetry / SPEICHER und LEISTUNG wieder am alten Platz, dafür NETZ · SESSION und NETZ · LIVE 200 px zur Mitte gerückt
+
 ## 1.1.2 – 2026-12-27
 - Clean 2026: equalizer bars now stand on the divider line and only rise upwards / Equalizer-Balken stehen jetzt auf der Trennlinie und schlagen nur nach oben aus
 

@@ -8840,7 +8840,7 @@
   <DisplayItem xsi:type="TextDisplayItem">
     <Name>NETZ · SESSION</Name>
     <Hidden>false</Hidden>
-    <X>96</X>
+    <X>296</X>
     <Y>340</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -8866,7 +8866,7 @@
   <DisplayItem xsi:type="SensorDisplayItem">
     <Name>↓</Name>
     <Hidden>false</Hidden>
-    <X>96</X>
+    <X>296</X>
     <Y>372</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -8915,7 +8915,7 @@
   <DisplayItem xsi:type="SensorDisplayItem">
     <Name>↑</Name>
     <Hidden>false</Hidden>
-    <X>96</X>
+    <X>296</X>
     <Y>416</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -8964,7 +8964,7 @@
   <DisplayItem xsi:type="TextDisplayItem">
     <Name>NETZ · LIVE</Name>
     <Hidden>false</Hidden>
-    <X>504</X>
+    <X>704</X>
     <Y>340</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -8990,7 +8990,7 @@
   <DisplayItem xsi:type="SensorDisplayItem">
     <Name>↓</Name>
     <Hidden>false</Hidden>
-    <X>504</X>
+    <X>704</X>
     <Y>372</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -9039,7 +9039,7 @@
   <DisplayItem xsi:type="SensorDisplayItem">
     <Name>↑</Name>
     <Hidden>false</Hidden>
-    <X>504</X>
+    <X>704</X>
     <Y>416</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -9088,7 +9088,7 @@
   <DisplayItem xsi:type="TextDisplayItem">
     <Name>SPEICHER</Name>
     <Hidden>false</Hidden>
-    <X>1866</X>
+    <X>1700</X>
     <Y>340</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -9114,7 +9114,7 @@
   <DisplayItem xsi:type="SensorDisplayItem">
     <Name>C:</Name>
     <Hidden>false</Hidden>
-    <X>1866</X>
+    <X>1700</X>
     <Y>372</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -9163,7 +9163,7 @@
   <DisplayItem xsi:type="SensorDisplayItem">
     <Name>D:</Name>
     <Hidden>false</Hidden>
-    <X>1866</X>
+    <X>1700</X>
     <Y>416</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -9212,7 +9212,7 @@
   <DisplayItem xsi:type="TextDisplayItem">
     <Name>LEISTUNG</Name>
     <Hidden>false</Hidden>
-    <X>2274</X>
+    <X>2108</X>
     <Y>340</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -9238,7 +9238,7 @@
   <DisplayItem xsi:type="SensorDisplayItem">
     <Name>CPU</Name>
     <Hidden>false</Hidden>
-    <X>2274</X>
+    <X>2108</X>
     <Y>372</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
@@ -9287,7 +9287,7 @@
   <DisplayItem xsi:type="SensorDisplayItem">
     <Name>GPU</Name>
     <Hidden>false</Hidden>
-    <X>2274</X>
+    <X>2108</X>
     <Y>416</Y>
     <IsLocked>false</IsLocked>
     <Rotation>0</Rotation>
