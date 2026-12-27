@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1 – 2026-12-27
+- Clean 2026: SPEICHER and LEISTUNG moved right, mirroring NETZ · SESSION / NETZ · LIVE / SPEICHER und LEISTUNG nach rechts verschoben, spiegelbildlich zu NETZ
+
 ## 1.1.0 – 2026-12-27
 
 Clean 2026 profile and plugin. Strom and Bento are unchanged.
