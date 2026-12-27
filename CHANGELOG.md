@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.4 – 2026-12-27
+- Clean 2026: NETZ and SPEICHER/LEISTUNG block pairs centred between edge and equalizer / NETZ- und SPEICHER/LEISTUNG-Blöcke mittig zwischen Rand und Equalizer
+
 ## 1.1.3 – 2026-12-27
 - Clean 2026: SPEICHER and LEISTUNG back in place; NETZ · SESSION and NETZ · LIVE moved 200 px towards the centre for symmetry / SPEICHER und LEISTUNG wieder am alten Platz, dafür NETZ · SESSION und NETZ · LIVE 200 px zur Mitte gerückt
 
