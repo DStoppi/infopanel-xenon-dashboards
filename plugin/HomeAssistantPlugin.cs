@@ -33,6 +33,13 @@ namespace InfoPanel.HomeAssistant
         // Spiel-Erkennung: 1 = kein Spiel im Vordergrund (FPS wird abgedeckt), 0 = Spiel laeuft
         private readonly PluginSensor _fpsHidden = new("fps_hidden", "FPS ausblenden", 1);
         private readonly PluginText _gameProcess = new("process", "Vordergrund-Programm", "-");
+        private readonly PluginSensor _likeState = new("like", "Like (0 aus, 1 sichtbar, 2 aktiv)", 0);
+        private readonly PluginSensor _dislikeState = new("dislike", "Dislike (0 aus, 1 sichtbar, 2 aktiv)", 0);
+        private LikeBridge? _likeBridge;
+        private Spectrum? _eq;
+        private readonly PluginSensor[,] _eqS = new PluginSensor[10, Spectrum.Bands];
+        private int _eqGroup;
+        private DateTime _nextLikeCfg = DateTime.MinValue;
         private DateTime _nextGameCheck = DateTime.MinValue;
         private string[] _games = [], _excluded = [], _gameFolders = [];
 
@@ -44,6 +51,9 @@ namespace InfoPanel.HomeAssistant
         private readonly PluginText _mPos = new("position", "Position", " ");
         private readonly PluginText _mDur = new("duration", "Dauer", " ");
         private readonly PluginSensor _mProgress = new("progress", "Fortschritt", 0, "%");
+        private readonly PluginSensor _mPlayState = new("playstate", "Wiedergabe (0 aus, 1 Pause, 2 spielt)", 0);
+        private string _mFullTitle = "";
+        private readonly PluginSensor _mGlow = new("glow", "Cover-Farbe (0 aus, 1-8 Farbgruppe)", 0);
         private DateTime _nextMedia = DateTime.MinValue;
         private bool _mediaBusy;
 
@@ -129,11 +139,26 @@ namespace InfoPanel.HomeAssistant
             music.Entries.Add(_mPos);
             music.Entries.Add(_mDur);
             music.Entries.Add(_mProgress);
+            music.Entries.Add(_mPlayState);
+            music.Entries.Add(_mGlow);
+            music.Entries.Add(_likeState);
+            music.Entries.Add(_dislikeState);
             containers.Add(music);
 
             var audio = new PluginContainer("audio", "Audio");
             audio.Entries.Add(_audioOut);
             containers.Add(audio);
+
+            // Equalizer: je Farbgruppe 1-9 ein Satz Baender; nur die Gruppe der aktuellen Cover-Farbe bekommt Werte
+            var eq = new PluginContainer("eq", "Equalizer");
+            for (int g = 1; g <= 9; g++)
+                for (int b = 0; b < Spectrum.Bands; b++)
+                {
+                    _eqS[g, b] = new PluginSensor($"eq{g}_{b + 1:00}", $"EQ Farbe {g} Band {b + 1}", 0);
+                    eq.Entries.Add(_eqS[g, b]);
+                }
+            containers.Add(eq);
+            try { _eq = new Spectrum { OnFrame = SetEq }; } catch { _eq = null; }
         }
 
         public override void Update() => throw new NotImplementedException();
@@ -204,6 +229,41 @@ namespace InfoPanel.HomeAssistant
                 finally { _mediaBusy = false; }
             }
 
+            // Like/Dislike (Chrome-Erweiterung + Tippen auf dem Xeneon)
+            if (now >= _nextLikeCfg)
+            {
+                _nextLikeCfg = now.AddSeconds(10);
+                try
+                {
+                    var c = ReadConfig();
+                    var port = int.TryParse(Get(c, "Like", "Port"), out var lp) && lp > 1024 ? lp : 52817;
+                    var off = Get(c, "Like", "Aktiv").Equals("nein", StringComparison.OrdinalIgnoreCase);
+                    if (off) { _likeBridge?.Dispose(); _likeBridge = null; }
+                    else
+                    {
+                        if (_likeBridge == null)
+                        {
+                            _likeBridge = new LikeBridge(port);
+                            _likeBridge.OnMedia = cmd => { MediaInfo.ControlAsync(cmd).GetAwaiter().GetResult(); _nextMedia = DateTime.MinValue; };
+                        }
+                        static LikeBridge.Area? Ar(string v) { var n = v.Split(',', StringSplitOptions.TrimEntries); return n.Length == 4 && n.All(x => int.TryParse(x, out _)) ? new LikeBridge.Area { X = int.Parse(n[0]), Y = int.Parse(n[1]), W = int.Parse(n[2]), H = int.Parse(n[3]) } : null; }
+                        if (Ar(Get(c, "Like", "LikeFeld")) is { } la) _likeBridge.LikeArea = la;
+                        if (Ar(Get(c, "Like", "DislikeFeld")) is { } da) _likeBridge.DislikeArea = da;
+                    }
+                }
+                catch { }
+            }
+            if (_eq != null) _eq.Active = _fpsHidden.Value != 0 && _mPlayState.Value == 2;
+            if (_likeBridge != null)
+            {
+                _likeBridge.Enabled = _fpsHidden.Value != 0 && _mActive.Value != 0;
+                _likeBridge.MediaEnabled = _likeBridge.Enabled;
+                _likeBridge.CurrentTitle = _mFullTitle;
+                var (lk, dl) = _likeBridge.GetStates();
+                _likeState.Value = lk; _dislikeState.Value = dl;
+            }
+            else { _likeState.Value = 0; _dislikeState.Value = 0; }
+
             // Freier Speicher alle 30 s
             if (now >= _nextDriveCheck)
             {
@@ -254,14 +314,17 @@ namespace InfoPanel.HomeAssistant
         {
             if (m == null)
             {
-                _mActive.Value = 0; _mProgress.Value = 0;
+                _mActive.Value = 0; _mProgress.Value = 0; _mPlayState.Value = 0; _mGlow.Value = 0; _mFullTitle = "";
                 _mSource.Value = _mTitle.Value = _mArtist.Value = _mPos.Value = _mDur.Value = " ";
                 return;
             }
             static string Cut(string s, int max) => s.Length <= max ? s : s[..(max - 1)].TrimEnd() + "…";
             static string Time(TimeSpan t) => t.TotalHours >= 1 ? t.ToString(@"h\:mm\:ss") : t.ToString(@"m\:ss");
             _mActive.Value = 1;
-            _mSource.Value = "● LÄUFT GERADE · " + m.Source;
+            _mPlayState.Value = m.Playing ? 2 : 1;
+            _mGlow.Value = m.Hue;
+            _mFullTitle = m.Title;
+            _mSource.Value = (m.Playing ? "LÄUFT GERADE · " : "PAUSIERT · ") + (m.Source is "CHROME" or "EDGE" && _likeBridge?.SiteName() is { } site ? site : m.Source);
             _mTitle.Value = Cut(m.Title, 32);
             _mArtist.Value = m.Artist.Length > 0 ? Cut(m.Artist, 48) : " ";
             var hasTime = m.Duration > TimeSpan.Zero;
@@ -411,6 +474,17 @@ namespace InfoPanel.HomeAssistant
         private static string Get(Dictionary<string, string> cfg, string section, string key) =>
             cfg.TryGetValue($"{section}.{key}", out var v) ? v : "";
 
-        public override void Close() => _http.Dispose();
+        public override void Close() { _eq?.Dispose(); _likeBridge?.Dispose(); _http.Dispose(); }
+
+        private void SetEq(float[] v)
+        {
+            int g = (int)_mGlow.Value;
+            if (g < 1 || g > 9) g = 0;
+            if (g != _eqGroup && _eqGroup != 0)
+                for (int b = 0; b < Spectrum.Bands; b++) _eqS[_eqGroup, b].Value = 0;
+            _eqGroup = g;
+            if (g == 0) return;
+            for (int b = 0; b < Spectrum.Bands; b++) _eqS[g, b].Value = v[b];
+        }
     }
 }
